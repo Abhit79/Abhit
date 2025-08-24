@@ -1,0 +1,556 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Student.Master.cs" Inherits="LearnXAcademy.MasterPages.Student" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server" /></title>
+    <link href="~/Assets/css/site.css" rel="stylesheet" />
+   <style>
+     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+     
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+     }
+
+     html, body {
+         height: 100%;
+         font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+         color: #1a1a1a;
+         line-height: 1.6;
+     }
+
+     form {
+         display: flex;
+         flex-direction: column;
+         min-height: 100vh;
+     }
+
+     /* --- Header --- */
+     .header {
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+         color: white;
+         padding: 1rem 2rem;
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         box-shadow: 0 4px 20px rgba(102, 126, 234, 0.15);
+         position: relative;
+         overflow: hidden;
+     }
+
+     .header::before {
+         content: '';
+         position: absolute;
+         top: 0;
+         left: 0;
+         right: 0;
+         bottom: 0;
+         background: linear-gradient(45deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+         backdrop-filter: blur(10px);
+     }
+
+     .header-content {
+         position: relative;
+         z-index: 2;
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         width: 100%;
+
+     }
+
+     .header-logo {
+         display: flex;
+         align-items: center;
+         gap: 0.75rem;
+     }
+
+     .header-logo .logo-icon {
+         font-size: 2rem;
+         background: linear-gradient(45deg, #fff, #f0f8ff);
+         -webkit-background-clip: text;
+         -webkit-text-fill-color: transparent;
+         background-clip: text;
+     }
+
+     .header h2 {
+         font-weight: 800;
+         font-size: 1.5rem;
+         background: linear-gradient(45deg, #fff, #f0f8ff);
+         -webkit-background-clip: text;
+         -webkit-text-fill-color: transparent;
+         background-clip: text;
+     }
+
+     .admin-info {
+         display: flex;
+         align-items: center;
+         gap: 1rem;
+         font-size: 0.9rem;
+         font-weight: 500;
+     }
+
+     .admin-avatar {
+         width: 40px;
+         height: 40px;
+         border-radius: 50%;
+         background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         font-weight: 700;
+         font-size: 1rem;
+     }
+
+     .btn-logout {
+         background: rgba(255, 255, 255, 0.15) !important;
+         color: white !important;
+         border: 2px solid rgba(255, 255, 255, 0.3) !important;
+         padding: 0.5rem 1rem !important;
+         border-radius: 25px !important;
+         font-weight: 600 !important;
+         cursor: pointer !important;
+         transition: all 0.3s ease !important;
+         backdrop-filter: blur(10px) !important;
+         font-size: 0.9rem !important;
+     }
+
+     .btn-logout:hover {
+         background: rgba(255, 255, 255, 0.25) !important;
+         transform: translateY(-2px) !important;
+         box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2) !important;
+     }
+
+     /* --- Page Wrapper --- */
+     .page-wrapper {
+         display: flex;
+         flex: 1;
+         min-height: calc(100vh - 80px);
+     }
+
+     /* --- Sidebar --- */
+     .sidebar {
+         background: white;
+         width: 280px;
+         box-shadow: 4px 0 20px rgba(0, 0, 0, 0.08);
+         padding: 2rem 0;
+         flex-shrink: 0;
+         position: relative;
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+         color:white
+     }
+
+     .sidebar::before {
+         content: '';
+         position: absolute;
+         top: 0;
+         right: 0;
+         width: 4px;
+         height: 100%;
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+         opacity: 0.3;
+     }
+
+     .sidebar-header {
+         padding: 0 1.5rem 1.5rem;
+         border-bottom: 1px solid #f1f5f9;
+         margin-bottom: 1rem;
+     }
+
+     .sidebar-title {
+         font-size: 0.8rem;
+         font-weight: 700;
+         color: white;
+         text-transform: uppercase;
+         letter-spacing: 0.05em;
+     }
+
+     .nav-item {
+         margin: 0.25rem 1rem;
+         color:white
+     }
+
+     .nav-link {
+         display: flex;
+         align-items: center;
+         gap: 0.75rem;
+         padding: 1rem 1.25rem;
+         color: white;
+         text-decoration: none;
+         font-weight: 500;
+         border-radius: 12px;
+         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+         position: relative;
+         overflow: hidden;
+     }
+
+     .nav-link::before {
+         content: '';
+         position: absolute;
+         left: 0;
+         top: 0;
+         bottom: 0;
+         width: 4px;
+         background: linear-gradient(to bottom, #667eea, #764ba2);
+         transform: scaleY(0);
+         transition: transform 0.3s ease;
+     }
+
+     .nav-link:hover {
+         background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+         color: #1a1a1a;
+         transform: translateX(4px);
+     }
+
+     .nav-link:hover::before {
+         transform: scaleY(1);
+     }
+
+     .nav-link.active {
+         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+         color: white;
+         font-weight: 600;
+         box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+     }
+
+     .nav-link.active::before {
+         transform: scaleY(1);
+         background: rgba(255, 255, 255, 0.3);
+     }
+
+     .nav-icon {
+         font-size: 1.1rem;
+         width: 20px;
+         text-align: center;
+     }
+
+     /* --- Content Area --- */
+     .content {
+         flex-grow: 1;
+         padding: 2.5rem;
+         background: transparent;
+         overflow: auto;
+         position: relative;
+     }
+
+     .content-wrapper {
+         background: white;
+         border-radius: 20px;
+         padding: 2rem;
+         box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+         min-height: calc(100vh - 200px);
+         border: 1px solid rgba(0, 0, 0, 0.05);
+     }
+
+     /* --- Footer --- */
+     footer {
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+         color: #cbd5e0;
+         padding: 3rem 0 1.5rem;
+         font-size: 0.9rem;
+         position: relative;
+         overflow: hidden;
+     }
+
+     footer::before {
+         content: '';
+         position: absolute;
+         top: 0;
+         left: 0;
+         right: 0;
+         height: 4px;
+         background: linear-gradient(135deg, #5a3e9b 0%, #3b246b 100%);
+     }
+
+     .footer-content {
+         max-width: 1200px;
+         margin: 0 auto;
+         padding: 0 2rem;
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+         gap: 2rem;
+     }
+
+     .footer-section h4 {
+         color: white;
+         margin-bottom: 1rem;
+         font-weight: 700;
+         display: flex;
+         align-items: center;
+         gap: 0.5rem;
+         font-size: 1.1rem;
+     }
+
+     .footer-section h5 {
+         color: white;
+         margin-bottom: 1rem;
+         font-weight: 600;
+         font-size: 1rem;
+     }
+
+     .footer-section p {
+         line-height: 1.6;
+         color: #94a3b8;
+     }
+
+     .footer-section ul {
+         list-style: none;
+         padding: 0;
+         margin: 0;
+     }
+
+     .footer-section ul li {
+         margin-bottom: 0.5rem;
+     }
+
+     .footer-section ul li a {
+         color: #94a3b8;
+         text-decoration: none;
+         transition: color 0.3s ease;
+     }
+
+     .footer-section ul li a:hover {
+         color: white;
+     }
+
+     .footer-bottom {
+         text-align: center;
+         border-top: 1px solid #334155;
+         margin-top: 2rem;
+         padding-top: 1.5rem;
+         color: #64748b;
+         font-size: 0.85rem;
+     }
+
+     /* --- Responsive Design --- */
+     @media (max-width: 1024px) {
+         .sidebar {
+             width: 240px;
+         }
+         
+         .content {
+             padding: 2rem;
+         }
+     }
+
+     @media (max-width: 768px) {
+         .header {
+             padding: 1rem;
+         }
+
+         .header h2 {
+             font-size: 1.2rem;
+         }
+
+         .sidebar {
+             position: fixed;
+             left: -280px;
+             top: 80px;
+             height: calc(100vh - 80px);
+             z-index: 1000;
+             transition: left 0.3s ease;
+         }
+
+         .sidebar.active {
+             left: 0;
+         }
+
+         .content {
+             padding: 1.5rem;
+             margin-left: 0;
+         }
+
+         .content-wrapper {
+             padding: 1.5rem;
+         }
+
+         .footer-content {
+             grid-template-columns: 1fr;
+             gap: 1.5rem;
+             padding: 0 1rem;
+         }
+     }
+
+     @media (max-width: 480px) {
+         .header {
+             padding: 0.75rem;
+         }
+
+         .admin-info {
+             gap: 0.5rem;
+         }
+
+         .content {
+             padding: 1rem;
+         }
+
+         .content-wrapper {
+             padding: 1rem;
+             border-radius: 15px;
+         }
+     }
+
+     /* --- Mobile Menu Toggle --- */
+     .mobile-menu-toggle {
+         display: none;
+         background: none;
+         border: none;
+         color: white;
+         font-size: 1.5rem;
+         cursor: pointer;
+         padding: 0.5rem;
+     }
+
+     @media (max-width: 768px) {
+         .mobile-menu-toggle {
+             display: block;
+         }
+     }
+
+     /* --- Scrollbar Styling --- */
+     .content::-webkit-scrollbar {
+         width: 6px;
+     }
+
+     .content::-webkit-scrollbar-track {
+         background: #f1f5f9;
+     }
+
+     .content::-webkit-scrollbar-thumb {
+         background: linear-gradient(to bottom, #667eea, #764ba2);
+         border-radius: 3px;
+     }
+ </style>
+
+    <script type="text/javascript">
+        window.onload = function () {
+            var currentUrl = window.location.pathname.toLowerCase();
+            var navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(function (link) {
+                if (link.getAttribute('href').toLowerCase().includes(currentUrl)) {
+                    link.classList.add('active');
+                }
+            });
+        };
+
+        function toggleMobileMenu() {
+            var sidebar = document.querySelector('.sidebar');
+            sidebar.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function (event) {
+            var sidebar = document.querySelector('.sidebar');
+            var toggle = document.querySelector('.mobile-menu-toggle');
+
+            if (window.innerWidth <= 768 &&
+                !sidebar.contains(event.target) &&
+                !toggle.contains(event.target)) {
+                sidebar.classList.remove('active');
+            }
+        });
+    </script>
+</head>
+<body>
+    <form runat="server">
+        <div class="header">
+            <div class="header-content">
+                <div class="header-logo">
+                    <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        ☰
+                    </button>
+                    <h2>AgeWiseDigital - Student Portal</h2>
+                </div>
+                <div class="student-info">
+                    <span>Student: <asp:Label ID="lblStudentName" runat="server" Text="Student" /></span>
+                    <a href="/Pages/Account/Login.aspx" class="btn-logout">Logout</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-title">Navigation</div>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="/Pages/Student/Dashboard.aspx" class="nav-link">
+                        <span class="nav-icon">📊</span>
+                        <span>Dashboard</span>
+                    </a>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="/Pages/Student/MyCourses.aspx" class="nav-link">
+                        <span class="nav-icon">📚</span>
+                        <span>My Courses</span>
+                    </a>
+                </div>
+                
+               
+            </div>
+
+            <div class="content">
+                <div class="content-wrapper">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <footer>
+        <div class="footer-content">
+            <!-- About -->
+            <div class="footer-section">
+                <h4>
+                    <span>🎓</span> AgeWiseDigital
+                </h4>
+                <p>
+                    Empowering learners of all ages with personalized digital education and innovative learning experiences tailored for every generation.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="~/Pages/Public/Home.aspx">Home</a></li>
+                    <li><a href="~/Pages/Public/Courses.aspx">Courses</a></li>
+                    <li><a href="~/Pages/Public/About.aspx">About Us</a></li>
+                    <li><a href="~/Pages/Public/Contact.aspx">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Features -->
+            <div class="footer-section">
+                <h5>Our Features</h5>
+                <ul>
+                    <li>Age-Appropriate Learning</li>
+                    <li>Expert Digital Mentors</li>
+                    <li>Interactive Courses</li>
+                    <li>Community Support</li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-section">
+                <h5>Contact Information</h5>
+                <p>
+                    Email: <a href="mailto:student@agewise.digital">student@agewise.digital</a><br />
+                    Phone: +1 (555) 123-4567<br />
+                    Address: 456 Digital Learning Ave<br />
+                    Innovation District, Tech City 54321
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 AgeWiseDigital. All rights reserved. | Bridging generations through digital learning.
+        </div>
+    </footer>
+</body>
+</html>

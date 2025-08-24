@@ -1,0 +1,737 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\addcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\addcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|c:\\users\\ittra\\downloads\\learnxacademy\\learnxacademy\\learnxacademy\\pages\\admin\\addcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\addcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|c:\\users\\ittra\\downloads\\learnxacademy\\learnxacademy\\learnxacademy\\pages\\public\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\public\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\account\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\account\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|c:\\users\\ittra\\downloads\\learnxacademy\\learnxacademy\\learnxacademy\\pages\\account\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\account\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\instructor.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\instructor.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\instructor\\instructordashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\instructor\\instructordashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\viewcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\viewcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\instructor\\instructordashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\instructor\\instructordashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\instructor.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\instructor.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|c:\\users\\ittra\\downloads\\learnxacademy\\learnxacademy\\learnxacademy\\pages\\student\\viewcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\viewcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\viewcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\viewcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\viewcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\viewcourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\mycourses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\enrollment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\enrollment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\enrollment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\enrollment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\discussion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\discussion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\discussion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\discussion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\discussion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\discussion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\discussion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\discussion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\certificate.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\student\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\manageusers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\manageusers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\manageusers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\admin\\manageusers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\student.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\student.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\masterpages\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\admin\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\admin\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\public\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\AgeWiseDigital.csproj|solutionrelative:learnxacademy\\pages\\public\\home.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\masterpages\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\masterpages\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\admin\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\learnxacademy\\pages\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E5E9C7-CF5F-4BE4-8A34-074550A439DE}|LearnXAcademy\\LearnXAcademy.csproj|solutionrelative:learnxacademy\\pages\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddCourse.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AddCourse.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\AddCourse.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AddCourse.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\AddCourse.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-03T06:30:06.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Public\\Home.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Public\\Home.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Public\\Home.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Public\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-03T06:25:41.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Account\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Account\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Account\\Login.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Account\\Login.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:36:57.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Instructor.Master.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Instructor.Master.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Instructor.Master.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Instructor.Master.cs",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Instructor.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:51:00.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Account\\Login.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Account\\Login.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Account\\Login.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Account\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-03T05:02:12.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T07:53:21.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddCourse.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AddCourse.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\AddCourse.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AddCourse.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\AddCourse.aspx.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAgwNIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:20:46.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InstructorDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwOoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:49:09.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Default.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Default.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Default.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T11:23:59.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViewCourse.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T08:40:12.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyCourses.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T08:39:59.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InstructorDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Instructor\\InstructorDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T06:47:50.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Instructor.Master",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Instructor.Master",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Instructor.Master",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Instructor.Master",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Instructor.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T06:46:07.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Admin.Master",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Admin.Master",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Admin.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T06:30:46.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewCourse.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:40:19.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ViewCourse.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAmwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:35:24.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Discussion.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:39:39.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Discussion.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T08:39:41.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Enrollment.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:39:45.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Certificate.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:39:33.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ViewCourse.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\ViewCourse.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-21T09:17:42.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvyEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T05:37:06.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyCourses.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\MyCourses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-21T01:26:45.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T08:39:13.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Enrollment.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Enrollment.aspx.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T03:41:53.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ManageUsers.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAqwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:38:41.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Discussion.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Discussion.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T18:32:39.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ManageUsers.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\ManageUsers.aspx.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAqwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:48:09.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Discussion.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Discussion.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T18:35:24.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Certificate.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Certificate.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T01:04:36.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Student.Master",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Student.Master",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Student.Master",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Student.Master",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Student.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-30T11:36:51.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvyEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T01:06:40.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Admin.Master.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:51:07.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Student\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T10:02:40.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Site.Master",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Site.Master",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Site.Master",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T07:32:27.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:19:10.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Reports.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwB8AAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T05:37:07.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Reports.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-02T06:23:17.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Reports.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\Reports.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwB8AAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T17:20:06.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Home.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Public\\Home.aspx.designer.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Public\\Home.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Public\\Home.aspx.designer.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Public\\Home.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:24:53.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Admin.Master.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "RelativeToolTip": "LearnXAcademy\\MasterPages\\Admin.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T11:45:40.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Reports.aspx",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\Reports.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T17:17:12.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\ittra\\Downloads\\LearnXAcademy\\LearnXAcademy\\LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "LearnXAcademy\\Pages\\Admin\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:25:25.293Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
